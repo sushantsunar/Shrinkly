@@ -1,0 +1,48 @@
+node_modules/
+
+# Next.js build output
+.next/
+out/
+
+# Environment files (secrets)
+.env
+.env.local
+.env*.local
+shortener-py/.env
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+shortener-py/.venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Databases
+prisma/dev.db
+prisma/dev.db-journal
+*.db
+*.sqlite
+*.sqlite3
+
+# Logs
+*.log
+npm-debug.log*
+dev.log
+
+# TypeScript build info
+*.tsbuildinfo
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+
+# Environment variables
+.env
+.env.*
+!.env.example
